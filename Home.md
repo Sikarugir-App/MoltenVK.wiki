@@ -8,7 +8,11 @@ If a release has a version appended with `-g` that’s the commit used.
 If a release has a version appended with `-pr` that’s the currently open PR that the build was built from.
 
 # Can these be used with CrossOver?
-Yes, however additional modifications would then be required.
+Yes.
+
+You’ll need to overwrite the copy of libMoltenVK.dylib found at `CrossOver.app/Contents/SharedSupport/CrossOver/`
+
+Additional modifications are required.
 
 You’ll need to modify a bottles `cxbottle.conf`, for this to apply to newly generated bottles also you’ll need to modify `CrossOver.app/Contents/SharedSupport/CrossOver/share/crossover/bottle_data/cxbottle.conf`
 
@@ -18,6 +22,7 @@ MVK_ALLOW_METAL_FENCES=1
 MVK_CONFIG_FULL_IMAGE_VIEW_SWIZZLE=1
 MVK_CONFIG_RESUME_LOST_DEVICE=1
 ```
+_Now also proceed to upgrade DXVK see the following section._
 
 # Do these work with DXVK?
 Yes, but _only_ versions that don’t require faked Vulkan extensions.
