@@ -27,7 +27,7 @@ _Now also proceed to upgrade DXVK see the following section._
 # Do these work with DXVK?
 Yes, but _only_ versions that don’t require faked Vulkan extensions.
 
-A good example of this is [DXVK-macOS](https://github.com/Gcenx/DXVK-macOS/releases/tag/v1.10.2)
+A good example of this is [DXVK-macOS](https://github.com/Gcenx/DXVK-macOS/releases/tag/v1.10.3)
 
 # Can these be used with Winehq packages?
 These are already being shipped in the latest Winehq 7.0 and later packages using the very latest version that’s available at that time.
